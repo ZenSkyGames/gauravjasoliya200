@@ -4,8 +4,8 @@
 
 - 正式域名：<https://gauravjasoliya200.xyz/>
 - 联系邮箱：gauravjasoliya200@gmail.com
-- GitHub 仓库：<https://github.com/ZenSkyGames/gauravjasoliya200Website>
-- GitHub Pages 设置：<https://github.com/ZenSkyGames/gauravjasoliya200Website/settings/pages>
+- GitHub 仓库：<https://github.com/ZenSkyGames/gauravjasoliya200>
+- GitHub Pages 设置：<https://github.com/ZenSkyGames/gauravjasoliya200/settings/pages>
 - 页面：首页、`/privacy-policy/`、`/terms-of-service/`。
 - 其他文件：`app-ads.txt`、`CNAME`、`robots.txt`、`sitemap.xml`、`404.html`。
 
@@ -53,7 +53,7 @@ NS、SOA、MX 和邮箱相关 TXT 记录不需要为了连接本网站而修改�
 
 ### 4. 等待 DNS 生效并启用 HTTPS
 
-回到 [GitHub Pages 设置](https://github.com/ZenSkyGames/gauravjasoliya200Website/settings/pages)，确认：
+回到 [GitHub Pages 设置](https://github.com/ZenSkyGames/gauravjasoliya200/settings/pages)，确认：
 
 - Source：**Deploy from a branch**。
 - Branch：**main**，目录：**/ (root)**。
