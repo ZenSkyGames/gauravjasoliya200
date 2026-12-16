@@ -79,5 +79,4 @@ h1, h2, h3, p { margin: 0; }
   .site-nav a { font-size: .9rem; }
   .contact-nav { padding: .35rem .65rem; }
   .brand { font-size: 1.25rem; gap: .45rem; }
-  .brand-suffix { display: none; }
 }
